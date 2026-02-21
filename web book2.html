@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mkambala Books | Safari ya Uhuru wa Akili</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a1a1a;
+            --accent: #d4af37;
+            --light: #f4f4f4;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light);
+            color: var(--primary);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 4px solid var(--accent);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: var(--accent);
+            margin-top: 0.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .book-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            padding: 20px 0;
+        }
+
+        .book-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .book-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .book-img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-bottom: 1px solid #eee;
+        }
+
+        .book-info {
+            padding: 20px;
+            text-align: center;
+            flex-grow: 1;
+        }
+
+        .book-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        .book-price {
+            font-size: 1.4rem;
+            color: #2c7a7b;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .buy-btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--primary);
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .buy-btn:hover {
+            background-color: #bfa030;
+        }
+
+        .payment-info {
+            background: var(--primary);
+            color: var(--white);
+            padding: 40px 20px;
+            text-align: center;
+            margin-top: 50px;
+            border-radius: 10px;
+        }
+
+        .payment-info h2 {
+            color: var(--accent);
+        }
+
+        .contact-section {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .contact-item {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #000;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 24px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>MKAMBALA BOOKS</h1>
+    <p>Kalamu Inayofungua Milango ya Maarifa na Uhuru wa Akili</p>
+</header>
+
+<div class="container">
+    <div class="book-grid">
+        
+        <div class="book-card">
+            <img src="drowned_mind.png" alt="The Drowned Mind" class="book-img">
+            <div class="book-info">
+                <div class="book-title">The Drowned Mind</div>
+                <div class="book-price">Tsh 3,500</div>
+                <a href="https://wa.me/255685511684?text=Habari, naomba kununua kitabu cha The Drowned Mind" class="buy-btn">Nunua Sasa</a>
+            </div>
+        </div>
+
+        <div class="book-card">
+            <img src="fikra_sahii.jpg" alt="Fikra Sahihi, Maisha Sahihi" class="book-img">
+            <div class="book-info">
+                <div class="book-title">Fikra Sahihi, Maisha Sahihi</div>
+                <div class="book-price">Tsh 3,500</div>
+                <a href="https://wa.me/255685511684?text=Habari, naomba kununua kitabu cha Fikra Sahihi" class="buy-btn">Nunua Sasa</a>
+            </div>
+        </div>
+
+        <div class="book-card">
+            <img src="intentionality.jpg" alt="The Power of Intentionality" class="book-img">
+            <div class="book-info">
+                <div class="book-title">The Power Intentionality</div>
+                <div class="book-price">Tsh 3,500</div>
+                <a href="https://wa.me/255685511684?text=Habari, naomba kununua kitabu cha Intentionality" class="buy-btn">Nunua Sasa</a>
+            </div>
+        </div>
+
+        <div class="book-card">
+            <img src="kivuli.jpg" alt="Kivuli Ndani ya Giza" class="book-img">
+            <div class="book-info">
+                <div class="book-title">Kivuli Ndani ya Giza (Sehemu ya Pili)</div>
+                <div class="book-price">Tsh 3,500</div>
+                <a href="https://wa.me/255685511684?text=Habari, naomba kununua kitabu cha Kivuli Ndani ya Giza" class="buy-btn">Nunua Sasa</a>
+            </div>
+        </div>
+
+        <div class="book-card">
+            <img src="stationery_biz.png" alt="Siri za Mafanikio ya Stationery" class="book-img">
+            <div class="book-info">
+                <div class="book-title">Siri za Mafanikio katika Biashara ya Stationery</div>
+                <div class="book-price">Tsh 5,000</div>
+                <a href="https://wa.me/255685511684?text=Habari, naomba kununua kitabu cha Biashara ya Stationery" class="buy-btn">Nunua Sasa</a>
+            </div>
+        </div>
+
+        <div class="book-card">
+            <img src="out_of_grave.png" alt="Out of the Grave" class="book-img">
+            <div class="book-info">
+                <div class="book-title">Out of the Grave: Journey to Mental Freedom</div>
+                <div class="book-price">Tsh 3,500</div>
+                <a href="https://wa.me/255685511684?text=Habari, naomba kununua kitabu cha Out of the Grave" class="buy-btn">Nunua Sasa</a>
+            </div>
+        </div>
+
+        <div class="book-card">
+            <img src="lugha_ya_ukweli.png" alt="Lugha ya Ukweli" class="book-img">
+            <div class="book-info">
+                <div class="book-title">Lugha ya Ukweli</div>
+                <div class="book-price">Tsh 3,500</div>
+                <a href="https://wa.me/255685511684?text=Habari, naomba kununua kitabu cha Lugha ya Ukweli" class="buy-btn">Nunua Sasa</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="payment-info">
+        <h2>JINSI YA KULIPIA</h2>
+        <p>Baada ya kuchagua kitabu chako, lipia kupitia namba ifuatayo:</p>
+        <p style="font-size: 1.8rem; font-weight: bold; color: var(--accent);">0750 742 215</p>
+        <p>(Tigo Pesa / M-Pesa / Airtel Money)</p>
+        <hr style="width: 50%; border: 0.5px solid #333; margin: 20px auto;">
+        
+        <div class="contact-section">
+            <div class="contact-item">
+                <h3><i class="fas fa-envelope"></i> Barua Pepe</h3>
+                <p>mkambalaiddi69@gmail.com<br>goatsullen@gmail.com</p>
+            </div>
+            <div class="contact-item">
+                <h3><i class="fab fa-whatsapp"></i> WhatsApp</h3>
+                <p>0685 511 684</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<a href="https://wa.me/255685511684" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<footer>
+    &copy; Iddi Mkambala 2026. Haki zote zimehifadhiwa.
+</footer>
+
+</body>
+</html>
